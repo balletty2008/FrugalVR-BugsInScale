@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fba2b9fa353011f43b27e97dc3aec523, type: 3}
+  m_Name: Wood Ant
+  m_EditorClassIdentifier: Assembly-CSharp::BugData
+  bugName: Asian Giant Hornet
+  longestSideMm: 40
+  sizeText: about 40 mm long
+  habitat: Forests in Asia, not in Finland
+  danger: Painful sting, stay away
+  funFact: It is the biggest hornet in the world.
+  pictureSprite: {fileID: 0}
+  habitatMap: {fileID: 21300000, guid: ca4c0dcf2d83617449e9a401d53f4072, type: 3}
+  modelPrefab: {fileID: 8128668236925612103, guid: 259e07d1099c6b340940c32cce3b15b3, type: 3}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fba2b9fa353011f43b27e97dc3aec523, type: 3}
+  m_Name: Peacock Butterfly
+  m_EditorClassIdentifier: Assembly-CSharp::BugData
+  bugName: Peacock Butterfly
+  longestSideMm: 55
+  sizeText: wings about 55 mm
+  habitat: Gardens and meadows
+  danger: Harmless
+  funFact: The spots on its wings look like eyes.
+  pictureSprite: {fileID: 0}
+  habitatMap: {fileID: 0}
+  modelPrefab: {fileID: 0}
