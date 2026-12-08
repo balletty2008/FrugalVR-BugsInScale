@@ -24,4 +24,13 @@ Monarch Butterfly:
 Ladybird:
 "Ladybird" (https://skfb.ly/owMXC) by Ginny Sutton is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+Dragonfly:
+"Dragonfly" (https://skfb.ly/ouoy7) by 7SkyArtist is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+Scorpion:
+"Scorpion" (https://skfb.ly/oQHSJ) by kenchoo is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+Hercules beetle:
+"Hercules" (https://skfb.ly/oBssF) by SAVIA_Colombia is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 Used https://github.com/epyyny/Cardboard-Calibration-Tool.git for calibration
