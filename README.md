@@ -12,9 +12,6 @@ Tick:
 Bumblebee:
 "Bumblebee" (https://skfb.ly/pvDuq) by butterflybliss is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-Bee:
-"Bee" (https://skfb.ly/oJBnC) by etro313 is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
-
 Asian giant hornet:
 "Asian giant hornet" (https://skfb.ly/pCMnX) by butterflybliss is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
@@ -24,5 +21,7 @@ Black widow:
 Monarch Butterfly:
 "Butterfly Monarch" (https://skfb.ly/oQNEP) by kenchoo is licensed under Creative Commons Attribution-NonCommercial (http://creativecommons.org/licenses/by-nc/4.0/).
 
+Ladybird:
+"Ladybird" (https://skfb.ly/owMXC) by Ginny Sutton is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 Used https://github.com/epyyny/Cardboard-Calibration-Tool.git for calibration
