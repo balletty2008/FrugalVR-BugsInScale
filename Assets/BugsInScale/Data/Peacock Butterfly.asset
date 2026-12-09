@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fba2b9fa353011f43b27e97dc3aec523, type: 3}
   m_Name: Peacock Butterfly
   m_EditorClassIdentifier: Assembly-CSharp::BugData
-  bugName: Peacock Butterfly
-  longestSideMm: 55
-  sizeText: wings about 55 mm
-  habitat: Gardens and meadows
-  danger: Harmless
-  funFact: The spots on its wings look like eyes.
+  bugName: Skorpioni
+  longestSideMm: 100
+  sizeText: "koko vaihtelee 1-18 cm v\xE4lilt\xE4"
+  habitat: "Aavikot, my\xF6s sademets\xE4t ja vuoristot"
+  danger: "Myrkyllisi\xE4"
+  funFact: Skorpiooneja on monenkokoisia. Vain muutaman lajin pisto on tappava.
   pictureSprite: {fileID: 0}
-  habitatMap: {fileID: 0}
-  modelPrefab: {fileID: 0}
+  habitatMap: {fileID: 21300000, guid: d7e0d7089f4c624468e93381d01e276e, type: 3}
+  modelPrefab: {fileID: 8128668236925612103, guid: a2c0f1d30a9045f4697c658fd5551ea5, type: 3}

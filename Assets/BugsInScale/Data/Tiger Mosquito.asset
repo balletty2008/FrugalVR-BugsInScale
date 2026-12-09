@@ -12,12 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fba2b9fa353011f43b27e97dc3aec523, type: 3}
   m_Name: Tiger Mosquito
   m_EditorClassIdentifier: Assembly-CSharp::BugData
-  bugName: Tiger Mosquito
-  longestSideMm: 7
-  sizeText: about 7 mm
-  habitat: Warm places near still water
-  danger: Can carry diseases
-  funFact: It has black and white stripes.
+  bugName: Monarkkiperhonen
+  longestSideMm: 125
+  sizeText: jopa 12,5 cm
+  habitat: Preeria, jokialue, rannikko, maatalousmaa
+  danger: Harmiton
+  funFact: "Koska toukkana sy\xF6v\xE4t mesisilkkiyrtti\xE4, perhoset ovat myrkyllisi\xE4
+    saalistajille."
   pictureSprite: {fileID: 0}
-  habitatMap: {fileID: 0}
-  modelPrefab: {fileID: 0}
+  habitatMap: {fileID: 21300000, guid: a24f7500c09bb5e438035dca1b0f63f1, type: 3}
+  modelPrefab: {fileID: 8128668236925612103, guid: 398c6c68a8548364bb7f7b4692d15139, type: 3}

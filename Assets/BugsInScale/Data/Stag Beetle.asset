@@ -12,12 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fba2b9fa353011f43b27e97dc3aec523, type: 3}
   m_Name: Stag Beetle
   m_EditorClassIdentifier: Assembly-CSharp::BugData
-  bugName: Stag Beetle
-  longestSideMm: 60
-  sizeText: up to about 70 mm
-  habitat: Old oak forests (not in Finland)
-  danger: Harmless, but can pinch
-  funFact: Males have jaws that look like antlers.
+  bugName: Herkuleskuoriainen
+  longestSideMm: 170
+  sizeText: jopa 17 cm
+  habitat: "Sademets\xE4t"
+  danger: Harmiton
+  funFact: "Ymp\xE4rist\xF6n kosteus vaikuttaa kuoriaisten v\xE4ritykseen. Voi jopa
+    pit\xE4\xE4 lemmikkin\xE4."
   pictureSprite: {fileID: 0}
-  habitatMap: {fileID: 0}
-  modelPrefab: {fileID: 0}
+  habitatMap: {fileID: 21300000, guid: b7ed9f54eba90d349abcd9fc98be0806, type: 3}
+  modelPrefab: {fileID: -6689036041284674117, guid: 5434c8a8f6e5ea04d83d7d8b8ca93473, type: 3}

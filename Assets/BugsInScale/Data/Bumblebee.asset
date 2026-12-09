@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fba2b9fa353011f43b27e97dc3aec523, type: 3}
   m_Name: Bumblebee
   m_EditorClassIdentifier: Assembly-CSharp::BugData
-  bugName: Bumblebee
+  bugName: Kimalainen
   longestSideMm: 15
-  sizeText: about 15 mm
-  habitat: Meadows and gardens
-  danger: Can sting
-  funFact: It helps flowers make seeds.
+  sizeText: noin 15 mm
+  habitat: "Niityill\xE4 ja puutarhoissa"
+  danger: "Voi pist\xE4\xE4"
+  funFact: "Auttavat kukkia kukkimaan. Pist\xE4v\xE4t vain puolustautuakseen."
   pictureSprite: {fileID: 0}
   habitatMap: {fileID: 21300000, guid: 38215bde7f7744f418cd4fcde66dbb4c, type: 3}
   modelPrefab: {fileID: 8128668236925612103, guid: 281b15566100d5649bbb9741948cda1e, type: 3}

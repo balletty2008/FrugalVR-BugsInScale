@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fba2b9fa353011f43b27e97dc3aec523, type: 3}
   m_Name: Tick
   m_EditorClassIdentifier: Assembly-CSharp::BugData
-  bugName: Tick
+  bugName: Punkki
   longestSideMm: 3
-  sizeText: about 3 mm
-  habitat: Tall grass and bushes
-  danger: Can carry diseases
-  funFact: It has eight legs, like a spider.
+  sizeText: 2-4 mm
+  habitat: "Kosteassa pitk\xE4ss\xE4 ruohossa"
+  danger: Voi kantaa vaarallisia tauteja
+  funFact: "Punkki on h\xE4m\xE4h\xE4kkiel\xE4in. Vain naaraat purevat."
   pictureSprite: {fileID: 0}
   habitatMap: {fileID: 21300000, guid: 486fdacc313c2874d8d8b211da1eeb21, type: 3}
   modelPrefab: {fileID: 8128668236925612103, guid: d9cc1bd80079be941b52e8e462b0bb4f, type: 3}

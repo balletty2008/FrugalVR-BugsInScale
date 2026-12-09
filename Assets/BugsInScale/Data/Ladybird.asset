@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fba2b9fa353011f43b27e97dc3aec523, type: 3}
   m_Name: Ladybird
   m_EditorClassIdentifier: Assembly-CSharp::BugData
-  bugName: Ladybird
-  longestSideMm: 7
-  sizeText: about 7 mm
-  habitat: Gardens and meadows
-  danger: Harmless
-  funFact: It eats tiny plant pests called aphids.
+  bugName: "Lepp\xE4kerttu"
+  longestSideMm: 10
+  sizeText: noin 10 mm
+  habitat: "Metsiss\xE4, rannoissa, niityiss\xE4"
+  danger: Harmiton
+  funFact: "Hy\xF6dyllinen \xF6t\xF6kk\xE4 puutarhassa, sy\xF6v\xE4t kirvoja"
   pictureSprite: {fileID: 0}
-  habitatMap: {fileID: 0}
-  modelPrefab: {fileID: 8128668236925612103, guid: cf38676b1abe55942a8534aa0d09d497, type: 3}
+  habitatMap: {fileID: 21300000, guid: dc01dbb256f0bff4a8a689141d4a5124, type: 3}
+  modelPrefab: {fileID: -6689036041284674117, guid: 9fdc8fdf614739841b80c51c785d0d50, type: 3}

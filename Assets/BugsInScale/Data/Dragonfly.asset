@@ -12,12 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fba2b9fa353011f43b27e97dc3aec523, type: 3}
   m_Name: Dragonfly
   m_EditorClassIdentifier: Assembly-CSharp::BugData
-  bugName: Dragonfly
-  longestSideMm: 75
-  sizeText: about 75 mm long
-  habitat: Near lakes and ponds
-  danger: Harmless to people
-  funFact: It can hover in the air.
+  bugName: Sudenkorento
+  longestSideMm: 120
+  sizeText: "siipien k\xE4rkiv\xE4li 12 cm, ruumis noin 9 cm"
+  habitat: "Vesist\xF6jen l\xE4hell\xE4"
+  danger: Harmiton ihmisille
+  funFact: "Voivat leijua ilmassa. Usein hyvin v\xE4rikk\xE4it\xE4"
   pictureSprite: {fileID: 0}
-  habitatMap: {fileID: 0}
-  modelPrefab: {fileID: 0}
+  habitatMap: {fileID: 21300000, guid: 70d6c771784d902479638e38d541491c, type: 3}
+  modelPrefab: {fileID: -6689036041284674117, guid: f83970a2dba5d9345bd0a381888424ef, type: 3}
