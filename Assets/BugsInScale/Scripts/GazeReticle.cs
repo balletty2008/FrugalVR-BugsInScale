@@ -6,7 +6,7 @@ public class GazeReticle : MonoBehaviour
 {
     public float maxDistance = 5f;
     public float idleDistance = 1.5f;
-    public Color ringColor = new Color(1f, 0.8f, 0.1f);
+    public Color ringColor = new Color(0.35f, 0.05f, 0.55f);
 
     Transform reticle;
     Image ring;

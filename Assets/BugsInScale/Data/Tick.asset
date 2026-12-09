@@ -17,7 +17,8 @@ MonoBehaviour:
   sizeText: 2-4 mm
   habitat: "Kosteassa pitk\xE4ss\xE4 ruohossa"
   danger: Voi kantaa vaarallisia tauteja
-  funFact: "Punkki on h\xE4m\xE4h\xE4kkiel\xE4in. Vain naaraat purevat."
+  funFact: "Punkki on h\xE4m\xE4h\xE4kkiel\xE4in. Vain naaraat purevat. N\xE4etk\xF6
+    punkkia p\xF6yd\xE4ll\xE4? Et varmaan sill\xE4 ne ovat hyvin pieni\xE4."
   pictureSprite: {fileID: 0}
   habitatMap: {fileID: 21300000, guid: 486fdacc313c2874d8d8b211da1eeb21, type: 3}
   modelPrefab: {fileID: 8128668236925612103, guid: d9cc1bd80079be941b52e8e462b0bb4f, type: 3}
